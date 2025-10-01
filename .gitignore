@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+anpr-env/
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific
+*.mp4
+*.avi
+*.webm
+*.mov
+*.pt
+*.weights
+*.onnx
+
+# Debug and output files
+debug_crops_*/
+output_*.webm
+output_*.mp4
+*.csv
+*.log
+
+# Sensitive files
+.env
+authorized_plates.txt
+
+# Large files
+best.pt
+yolo*.pt
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# JSON output files (optional - remove if you want to track them)
+*.json
